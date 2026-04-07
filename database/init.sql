@@ -1,0 +1,9 @@
+CREATE TABLE IF NOT EXISTS mahasiswa (
+    id SERIAL PRIMARY KEY,
+    nama VARCHAR(100) NOT NULL,
+    nim VARCHAR(20) UNIQUE NOT NULL
+);
+
+INSERT INTO mahasiswa (nama, nim) VALUES 
+('Stella Amelia', '24083000112')
+ON CONFLICT (nim) DO NOTHING;
